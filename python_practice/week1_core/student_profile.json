@@ -1,0 +1,14 @@
+{
+    "name": "Alex Morgan",
+    "student_id": 1042,
+    "courses": [
+        {
+            "name": "Python Basics",
+            "grade": "A"
+        },
+        {
+            "name": "Data Structures",
+            "grade": "B+"
+        }
+    ]
+}
